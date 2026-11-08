@@ -6,7 +6,7 @@ Use the [issue forms](https://github.com/SMD-Bioinformatics-Lund/smd-reports/iss
 for bugs, feature requests, documentation, usage questions and maintenance tasks.
 Select the priority, affected components and report templates. Include the package version
 and a minimal example for bugs. Report vulnerabilities through the private link described
-in [the security policy](https://github.com/SMD-Bioinformatics-Lund/smd-reports/blob/f8447137722fbc74d00cb318b26996a4e8af7341/SECURITY.md).
+in [the security policy](https://github.com/SMD-Bioinformatics-Lund/smd-reports/blob/ae7ec5d658c244e232523b7babd8ee4d33a3c5b0/SECURITY.md).
 
 Issues receive type, priority, component and template labels from the form. Maintainers
 confirm priority, assign an owner and select a milestone when scheduling work.
@@ -61,6 +61,26 @@ python -m mkdocs build --strict
 The coverage minimum is 75%, including branches. Add tests for observable behavior and
 failure cases; see [testing and releases](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Testing-and-releases) for distribution checks.
 Use `python -m mkdocs serve` to preview documentation locally.
+
+## Documentation hosting
+
+The `.readthedocs.yaml` file configures Read the Docs to build `mkdocs.yml` with Python
+3.12 and the package's `docs` extra. Documentation warnings fail the build, as they do in CI.
+
+To enable hosting:
+
+1. Sign in to [Read the Docs](https://app.readthedocs.org/) and connect GitHub.
+2. Add a project and import `SMD-Bioinformatics-Lund/smd-reports` through the GitHub integration.
+3. Select a branch containing `.readthedocs.yaml`. Use `master` for release documentation;
+   development branches can be activated separately for previews.
+4. Run the first build and verify the published documentation URL.
+5. Update the GitHub website field, README documentation links and package documentation URL
+   to the published site.
+
+After import, the GitHub integration rebuilds enabled versions when their source changes.
+The project must be imported into Read the Docs before pushes can publish documentation.
+Until a hosted site is available, the [GitHub wiki](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki)
+is the public documentation link.
 
 ## Example reports
 
