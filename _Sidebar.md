@@ -1,6 +1,7 @@
+- [Overview](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Home)
+
 **Getting started**
 
-- [Overview](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Home)
 - [Installation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Installation)
 - [Quickstart](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Quickstart)
 
