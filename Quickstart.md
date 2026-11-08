@@ -1,0 +1,68 @@
+# Quickstart
+
+Install the package:
+
+```sh
+python -m pip install smd-reports
+```
+
+Save this as `report.json`:
+
+```json
+{
+  "title": "Example Report",
+  "language": "en",
+  "report": {
+    "report_id": "DEMO-001",
+    "generated_at": "2026-01-01T12:00:00Z"
+  },
+  "sections": [
+    {
+      "kind": "table",
+      "key": "results",
+      "columns": [
+        {
+          "label": "Measure"
+        },
+        {
+          "label": "Value"
+        }
+      ],
+      "rows": [
+        [
+          "Example A",
+          12
+        ]
+      ],
+      "heading": "Results"
+    },
+    {
+      "kind": "summary",
+      "key": "summary",
+      "text": "Synthetic demonstration.",
+      "heading": "Conclusion"
+    }
+  ]
+}
+```
+
+Omitting `application` selects the neutral default theme. `sample_id` is optional.
+Choose a [preset](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Report-examples) when you want a different report identity.
+
+Validate and render:
+
+```sh
+smd-reports validate report.json
+smd-reports render report.json --format html --output report.html
+```
+
+Open `report.html` in a browser. For PDF:
+
+```sh
+python -m pip install "smd-reports[pdf]"
+smd-reports render report.json --format pdf --output report.pdf
+```
+
+See [installation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Installation) for native PDF dependencies,
+[Python usage](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Python-usage) for imports and [JSON inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/JSON-format) for
+additional columns, translations, logos and detailed sections.

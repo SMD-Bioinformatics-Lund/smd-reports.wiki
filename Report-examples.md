@@ -1,0 +1,29 @@
+# Report examples and presets
+
+The neutral `generic` preset is the default. Omit `application` to use it, or select a
+preset explicitly. Every preset uses the same [JSON format](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/JSON-format), section
+components and rendering methods. Choosing a preset changes the theme and header identity;
+columns and content are supplied by the JSON document.
+
+| Preset | Example input | Demonstrates |
+| --- | --- | --- |
+| `generic` | `examples/inputs/generic.json` | Neutral header, optional sample ID, translated tables and narrative |
+| `coyote3` | `examples/inputs/coyote3-dna.json` | Summary tables, plots and finding cards; optional DNA/RNA heading |
+| `genexus` | `examples/inputs/genexus-en.json` | Compact finding fields with full-width comments |
+| `cll_genie` | `examples/inputs/cll-genie-positive.json` | Grouped detail grids with column spans and conditional empty rows |
+| `pgx` | `examples/inputs/pgx.json` | Multiple tables, localized labels and recommendations |
+
+Browse the [example inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/f8447137722fbc74d00cb318b26996a4e8af7341/examples/inputs)
+and [HTML/PDF previews](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/f8447137722fbc74d00cb318b26996a4e8af7341/examples/rendered).
+All previews use synthetic values and example artwork.
+
+## Choosing section layouts
+
+Use `table` for rows with shared column headings, `details` for repeated cards, and `grid`
+for arrangements that combine fields or span columns. Define labels once in `columns` and
+append one list of values per record to `rows`. Add plots through a section's `images`
+list, or use an `image` section for a standalone figure.
+
+Use `summary` for a highlighted conclusion on its own page, and `text`, `description`
+or `references` for narrative content. Each accepts plain text or sanitized Markdown.
+See the [JSON guide](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/JSON-format) for complete field definitions and layout examples.
