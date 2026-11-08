@@ -13,8 +13,8 @@ columns and content are supplied by the JSON document.
 | `cll_genie` | `examples/inputs/cll-genie-positive.json` | Grouped detail grids with column spans and conditional empty rows |
 | `pgx` | `examples/inputs/pgx.json` | Multiple tables, localized labels and recommendations |
 
-Browse the [example inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0d5397f1273e39704003bcf00373ef6523a28695/examples/inputs)
-and [HTML/PDF previews](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0d5397f1273e39704003bcf00373ef6523a28695/examples/rendered).
+Browse the [example inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0cef36e5b8690fabe0752b531336f1ceebda8039/examples/inputs)
+and [HTML/PDF previews](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0cef36e5b8690fabe0752b531336f1ceebda8039/examples/rendered).
 All previews use synthetic values and example artwork.
 
 The Coyote3 DNA example places the genome-wide CNV profile on a separate page after the
