@@ -13,8 +13,8 @@ columns and content are supplied by the JSON document.
 | `cll_genie` | `examples/inputs/cll-genie-positive.json` | Grouped detail grids with column spans and conditional empty rows |
 | `pgx` | `examples/inputs/pgx.json` | Multiple tables, localized labels and recommendations |
 
-Browse the [example inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0e6ca8602652b18126d6fa31ed4e8b26529f9da8/examples/inputs)
-and [HTML/PDF previews](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0e6ca8602652b18126d6fa31ed4e8b26529f9da8/examples/rendered).
+Browse the [example inputs](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0d5397f1273e39704003bcf00373ef6523a28695/examples/inputs)
+and [HTML/PDF previews](https://github.com/SMD-Bioinformatics-Lund/smd-reports/tree/0d5397f1273e39704003bcf00373ef6523a28695/examples/rendered).
 All previews use synthetic values and example artwork.
 
 The Coyote3 DNA example places the genome-wide CNV profile on a separate page after the
@@ -25,7 +25,7 @@ Omit the image section when no profile is supplied.
 ## Choosing section layouts
 
 Use `table` for rows with shared column headings, `details` for repeated cards, and `grid`
-for arrangements that combine fields or span columns. Define labels once in `columns` and
+for arrangements that combine fields or span columns. Define labels by language in `columns` and
 append one list of values per record to `rows`. Add plots through a section's `images`
 list, or use an `image` section for a standalone figure.
 
