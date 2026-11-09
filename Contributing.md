@@ -30,6 +30,18 @@ changed by maintainers when those form fields have not changed. Custom labels ar
 Labels are defined in `.github/labels.json`. The Issue management workflow synchronizes them
 when that file changes on `master`; it can also be run manually.
 
+## Dependency maintenance
+
+Dependabot provides private dependency alerts to authorized repository users. Automatic
+security-update pull requests are disabled in repository settings. The Dependabot
+configuration also disables version-update pull requests for Python packages and GitHub
+Actions. Review dependency updates manually on a development branch and run the full
+checks before merging.
+
+Report vulnerabilities through the private reporting link in `SECURITY.md`; keep findings
+out of public issues and workflow output. Publishing an advisory is a separate maintainer
+action. Public dependency versions and published third-party advisories remain visible.
+
 ## Development setup
 
 From a source checkout, create an environment and install the development tools:
@@ -54,7 +66,7 @@ Document public classes and functions with a concise description and relevant `A
 ## Tests and documentation
 
 ```sh
-python -m pytest -q --cov=smd_reports --cov-branch --cov-report=term-missing --cov-report=html
+python -m pytest -n 2 -q --durations=10 --cov=smd_reports --cov-branch --cov-report=term-missing --cov-report=html
 python -m mkdocs build --strict
 ```
 
@@ -68,7 +80,7 @@ Documentation is hosted at [smd-reports.readthedocs.io/en/latest/](https://smd-r
 The `.readthedocs.yaml` file configures builds using `mkdocs.yml`, Python 3.12 and the
 package's `docs` extra. Documentation warnings fail the build, as they do in CI.
 
-![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/c43f7ef819c97e78f5e3d6fa080de6326081ac2e/docs/assets/documentation-workflow.svg)
+![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/04d28e37a0cbbc1f90e8d86297e8fb466336a8b7/docs/assets/documentation-workflow.svg)
 
 The Read the Docs GitHub integration rebuilds enabled versions when their source changes.
 Use `master` for release documentation; additional branches and tags can be enabled in the
@@ -145,7 +157,7 @@ under `.artifacts/`.
 
 ## Pull requests
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/c43f7ef819c97e78f5e3d6fa080de6326081ac2e/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/04d28e37a0cbbc1f90e8d86297e8fb466336a8b7/docs/assets/development-workflow.svg)
 
 Create feature or bugfix branches from `dev` and open development PRs against `dev`.
 Include the behavior change and relevant test results. Development PRs use squash merges.
