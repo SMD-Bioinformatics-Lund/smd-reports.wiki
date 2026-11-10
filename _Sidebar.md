@@ -15,6 +15,7 @@
 
 **Reference**
 
+- [Configuration reference](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Configuration-reference)
 - [Python API reference](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Python-reference)
 - [Command-line reference](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Command-line)
 

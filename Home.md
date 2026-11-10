@@ -4,11 +4,11 @@ Render validated JSON documents as standalone HTML and PDF from Python or the co
 The package provides reusable report sections, configurable branding, English/Swedish labels
 and print layouts with repeating headers, footers and page numbers.
 
-Use the neutral default theme or select a built-in preset. Define columns once and supply
+Select a theme and layout independently, or use a built-in preset. Define columns once and supply
 values as lists of rows. Add fields, translations, detail cards and plots through JSON.
 HTML embeds styles, fonts and artwork for offline viewing and conversion.
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/04d28e37a0cbbc1f90e8d86297e8fb466336a8b7/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/3af220426f12e20a497afb9d794a22f9133aa0fd/docs/assets/report-workflow.svg)
 
 Start with [installation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Installation) and the [quickstart](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Quickstart).
 The [JSON guide](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/JSON-format) describes the document format, [Python usage](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Python-usage)
