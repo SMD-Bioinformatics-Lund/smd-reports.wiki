@@ -10,7 +10,7 @@ Path("report.html").write_text(renderer.render_html(report), encoding="utf-8")
 Path("report.pdf").write_bytes(renderer.render_pdf(report))
 ```
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/3af220426f12e20a497afb9d794a22f9133aa0fd/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/76ba98c3e783d61faeb4247cec9d2ad6bcfa58c7/docs/assets/report-workflow.svg)
 
 ## Portable HTML
 
@@ -124,7 +124,7 @@ comparing outputs. See [installation](https://github.com/SMD-Bioinformatics-Lund
 ## Template and package versions
 
 Each report footer shows the template name, its revision and the installed package version,
-for example `Coyote3 DNA · Template 0.3.0 · smd-reports 0.3.0`.
+for example `Coyote3 DNA · Template 0.4.1 · smd-reports 0.4.1`.
 Swedish reports use `Mall` as the template label.
 
 A template revision identifies the package release in which that template last changed.
@@ -135,12 +135,12 @@ Both values are supplied by the package and cannot be overridden in report JSON.
 
 | Template | Revision |
 | --- | --- |
-| Generic | 0.3.0 |
-| Coyote3 DNA | 0.3.0 |
-| Coyote3 RNA | 0.3.0 |
-| Genexus | 0.3.0 |
-| CLL Genie | 0.3.0 |
-| PGx | 0.3.0 |
+| Generic | 0.4.1 |
+| Coyote3 DNA | 0.4.1 |
+| Coyote3 RNA | 0.4.1 |
+| Genexus | 0.4.1 |
+| CLL Genie | 0.4.1 |
+| PGx | 0.4.1 |
 
 Inspect `report.template_name`, `report.template_version` and `report.rendering_metadata`
 from Python. A package release may update only the templates affected by its changes.
