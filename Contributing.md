@@ -56,7 +56,9 @@ python -m pre_commit run --all-files
 
 PDF tests require the native libraries listed in [installation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Installation).
 Pre-commit runs Ruff linting and formatting, checks JSON/YAML/TOML, and checks whitespace
-and merge conflict markers. CI runs the same hooks. Ruff uses a 100-character line limit
+and merge conflict markers. CI runs the same hooks. Quality runs only for pull requests into `dev` and `master`;
+branch pushes and release tags do not start additional Quality runs. A newer commit
+cancels the superseded run for that PR. Ruff uses a 100-character line limit
 and Google-style docstrings; EditorConfig supplies matching editor defaults.
 
 Document public classes and functions with a concise description and relevant `Args`,
@@ -80,7 +82,7 @@ Documentation is hosted at [smd-reports.readthedocs.io/en/latest/](https://smd-r
 The `.readthedocs.yaml` file configures builds using `mkdocs.yml`, Python 3.12 and the
 package's `docs` extra. Documentation warnings fail the build, as they do in CI.
 
-![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/76ba98c3e783d61faeb4247cec9d2ad6bcfa58c7/docs/assets/documentation-workflow.svg)
+![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/10e28d592919d42023d55c0c8fcc363c52bc6058/docs/assets/documentation-workflow.svg)
 
 The Read the Docs GitHub integration rebuilds enabled versions when their source changes.
 Use `master` for release documentation; additional branches and tags can be enabled in the
@@ -155,9 +157,20 @@ python examples/reports.py --previews --pdf --output examples/rendered
 Review the PDFs and keep their data and artwork synthetic. Other generated output belongs
 under `.artifacts/`.
 
+## CI workload
+
+The supported-Python matrix runs tests on 3.10, 3.12 and 3.14. Lint runs once, and
+distributions are built and installed once on Python 3.12. The PDF job retains full
+branch coverage, native rendering tests and example checks. PR artifacts are retained
+for seven days. Required branch-protection check names remain unchanged.
+
+Release publishing verifies successful checks on identical release-PR contents before
+building distributions; it does not repeat the PR test suite. Wiki publishing generates
+and synchronizes the documentation already checked by the PR documentation job.
+
 ## Pull requests
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/76ba98c3e783d61faeb4247cec9d2ad6bcfa58c7/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/10e28d592919d42023d55c0c8fcc363c52bc6058/docs/assets/development-workflow.svg)
 
 Create feature or bugfix branches from `dev` and open development PRs against `dev`.
 Include the behavior change and relevant test results. Development PRs use squash merges.

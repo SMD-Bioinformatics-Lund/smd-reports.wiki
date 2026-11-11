@@ -4,7 +4,7 @@ Publishing is manual. The `Publish package` workflow has no push, tag or release
 trigger. It runs only after a maintainer starts it on `master` with an existing release
 tag and the confirmation `publish`.
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/76ba98c3e783d61faeb4247cec9d2ad6bcfa58c7/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/10e28d592919d42023d55c0c8fcc363c52bc6058/docs/assets/development-workflow.svg)
 
 ## One-time account configuration
 
@@ -47,6 +47,13 @@ After the development PR is merged into `dev` and the release PR is merged into 
 
 The workflow requires a matching nonempty changelog entry and a version newer than previous
 release tags on `master`. It also checks tag/version agreement, tag existence and ancestry, then runs
-tests, lint, documentation, distribution checks and isolated wheel/source installation.
+a successful merged release PR with exactly the same Git tree. Its Quality run must
+have passed lint, documentation, every supported Python version and PDF tests, and its
+branch-flow checks must have passed. Fork runs, skipped checks and changed release
+contents do not satisfy this requirement.
+
+Publication then builds and checks distributions and verifies isolated wheel/source
+installation. It reuses the completed PR validation instead of repeating the full test
+suite for TestPyPI and PyPI. Each index still requires its own explicit dispatch.
 Only the checked artifacts are passed to the publishing job. Package versions cannot be
 overwritten; an existing version requires a new release rather than replacement files.
