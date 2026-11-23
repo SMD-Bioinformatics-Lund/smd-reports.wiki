@@ -8,7 +8,7 @@ Select a theme and layout independently, or use a built-in preset. Define column
 values as lists of rows. Add fields, translations, detail cards and plots through JSON.
 HTML embeds styles, fonts and artwork for offline viewing and conversion.
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/76ba98c3e783d61faeb4247cec9d2ad6bcfa58c7/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/9297e8a9ae65eeff8ea4179970bb69a194dfd2a3/docs/assets/report-workflow.svg)
 
 Start with [installation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Installation) and the [quickstart](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Quickstart).
 The [JSON guide](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/JSON-format) describes the document format, [Python usage](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Python-usage)

@@ -82,7 +82,7 @@ Documentation is hosted at [smd-reports.readthedocs.io/en/latest/](https://smd-r
 The `.readthedocs.yaml` file configures builds using `mkdocs.yml`, Python 3.12 and the
 package's `docs` extra. Documentation warnings fail the build, as they do in CI.
 
-![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/10e28d592919d42023d55c0c8fcc363c52bc6058/docs/assets/documentation-workflow.svg)
+![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/9297e8a9ae65eeff8ea4179970bb69a194dfd2a3/docs/assets/documentation-workflow.svg)
 
 The Read the Docs GitHub integration rebuilds enabled versions when their source changes.
 Use `master` for release documentation; additional branches and tags can be enabled in the
@@ -148,7 +148,7 @@ names fail the documentation check.
 ## Example reports
 
 JSON files in `examples/inputs/` are the source for the report examples. Regenerate the
-six versioned HTML/PDF previews after changing report appearance:
+HTML and PDF previews for every JSON example after changing report appearance:
 
 ```sh
 python examples/reports.py --previews --pdf --output examples/rendered
@@ -170,7 +170,7 @@ and synchronizes the documentation already checked by the PR documentation job.
 
 ## Pull requests
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/10e28d592919d42023d55c0c8fcc363c52bc6058/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/9297e8a9ae65eeff8ea4179970bb69a194dfd2a3/docs/assets/development-workflow.svg)
 
 Create feature or bugfix branches from `dev` and open development PRs against `dev`.
 Include the behavior change and relevant test results. Development PRs use squash merges.
