@@ -10,7 +10,7 @@ Path("report.html").write_text(renderer.render_html(report), encoding="utf-8")
 Path("report.pdf").write_bytes(renderer.render_pdf(report))
 ```
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/9297e8a9ae65eeff8ea4179970bb69a194dfd2a3/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/198d15c70b922f8024bf6ffb550b310f184905c6/docs/assets/report-workflow.svg)
 
 ## Portable HTML
 
@@ -129,7 +129,7 @@ comparing outputs. See [installation](https://github.com/SMD-Bioinformatics-Lund
 Each report footer shows its name and the installed package version. When JSON includes
 `provenance.application_version`, the footer also shows that value next to the report name.
 For example, `"application_version": "3.1.2"` produces
-`Coyote3 DNA v3.1.2 | smd-reports v0.6.0`. Numeric versions get a leading `v`.
+`Coyote3 DNA v3.1.2 | smd-reports v0.6.1`. Numeric versions get a leading `v`.
 The package version identifies the shared template, preset defaults and built-in palettes.
 
 For custom palettes, set a theme name and an optional `revision`. The renderer records
