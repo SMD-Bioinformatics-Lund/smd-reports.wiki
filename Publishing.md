@@ -4,7 +4,7 @@ Publishing is manual. The `Publish package` workflow has no push, tag or release
 trigger. It runs only after a maintainer starts it on `master` with an existing release
 tag and the confirmation `publish`.
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/198d15c70b922f8024bf6ffb550b310f184905c6/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/e54f1d394f328af3f87629b5f5530cd5d8df07b4/docs/assets/development-workflow.svg)
 
 ## One-time account configuration
 
