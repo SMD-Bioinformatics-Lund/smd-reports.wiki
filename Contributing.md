@@ -82,7 +82,7 @@ Documentation is hosted at [smd-reports.readthedocs.io/en/latest/](https://smd-r
 The `.readthedocs.yaml` file configures builds using `mkdocs.yml`, Python 3.12 and the
 package's `docs` extra. Documentation warnings fail the build, as they do in CI.
 
-![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/e54f1d394f328af3f87629b5f5530cd5d8df07b4/docs/assets/documentation-workflow.svg)
+![Documentation source, Read the Docs and GitHub wiki workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/615be5f9cbe34883fc514910578dc28f35cd8628/docs/assets/documentation-workflow.svg)
 
 The Read the Docs GitHub integration rebuilds enabled versions when their source changes.
 Use `master` for release documentation; additional branches and tags can be enabled in the
@@ -170,7 +170,7 @@ and synchronizes the documentation already checked by the PR documentation job.
 
 ## Pull requests
 
-![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/e54f1d394f328af3f87629b5f5530cd5d8df07b4/docs/assets/development-workflow.svg)
+![Development branches and manual package publishing workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/615be5f9cbe34883fc514910578dc28f35cd8628/docs/assets/development-workflow.svg)
 
 Create feature or bugfix branches from `dev` and open development PRs against `dev`.
 Include the behavior change and relevant test results. Development PRs use squash merges.
@@ -180,8 +180,9 @@ up-to-date branch. The maintainer `ramsainanduri` may bypass the approving-revie
 for solo maintenance. Required CI checks and the other protections still apply, including to
 administrators. Force pushes and branch deletion are blocked. Required checks are `branch-flow`, `lint`, `docs`, `core (3.10)`, `core (3.12)`,
 `core (3.14)` and `pdf`. Release PRs to `master` must originate from this repository's `dev`
-branch. The required `branch-flow` job also checks version increases and matching release
-notes on PRs into `master`; see [release preparation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Testing-and-releases#release-preparation).
+branch. A promotion limited to documentation can use the current package version.
+The required `branch-flow` job checks the version increase and release notes for package
+changes; see [release preparation](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Testing-and-releases#release-preparation).
 The PR templates in `.github/PULL_REQUEST_TEMPLATE/` describe the expected checks.
 
 See [publishing setup](https://github.com/SMD-Bioinformatics-Lund/smd-reports/wiki/Publishing) for release configuration and commands.

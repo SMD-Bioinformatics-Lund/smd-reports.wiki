@@ -10,7 +10,7 @@ Path("report.html").write_text(renderer.render_html(report), encoding="utf-8")
 Path("report.pdf").write_bytes(renderer.render_pdf(report))
 ```
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/e54f1d394f328af3f87629b5f5530cd5d8df07b4/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/615be5f9cbe34883fc514910578dc28f35cd8628/docs/assets/report-workflow.svg)
 
 ## Portable HTML
 
@@ -40,7 +40,12 @@ Set `page_break_before: true` on any other section for an additional break.
 
 Use `presentation.header_height_mm` and `footer_height_mm` to adjust reserved print space.
 Genexus repeats the report title in its header. The accreditation logo, when enabled,
-appears opposite the template and package versions and page number.
+appears opposite the report name, package version and page number.
+
+Table content is vertically centered in HTML and PDF, including in merged cells.
+Finding-grid headings align to the left. Finding labels retain the theme tint across
+the full cell beside long comments. Standalone badges are centered in their cells,
+and tier badges use a smaller font than other badges.
 
 ## Page size
 
