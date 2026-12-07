@@ -10,12 +10,16 @@ Path("report.html").write_text(renderer.render_html(report), encoding="utf-8")
 Path("report.pdf").write_bytes(renderer.render_pdf(report))
 ```
 
-![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/615be5f9cbe34883fc514910578dc28f35cd8628/docs/assets/report-workflow.svg)
+![JSON input to HTML and PDF report workflow](https://raw.githubusercontent.com/SMD-Bioinformatics-Lund/smd-reports/d6410d93d73115a9cee6eb781b686ffa96e36fa5/docs/assets/report-workflow.svg)
 
 ## Portable HTML
 
 HTML embeds CSS, print rules, Source Sans 3 fonts and artwork. Plain text is escaped and
 Markdown is sanitized. Reports require no JavaScript or external assets.
+The header separator uses a gradient on screen and a solid theme accent when printed.
+Print uses solid cell backgrounds and embeds opaque artwork for WeasyPrint conversion.
+The package checks for transparency groups before returning a PDF.
+Regenerate existing standalone HTML to include the print artwork.
 
 Convert the HTML on another machine with:
 
@@ -134,7 +138,7 @@ comparing outputs. See [installation](https://github.com/SMD-Bioinformatics-Lund
 Each report footer shows its name and the installed package version. When JSON includes
 `provenance.application_version`, the footer also shows that value next to the report name.
 For example, `"application_version": "3.1.2"` produces
-`Coyote3 DNA v3.1.2 | smd-reports v0.7.0`. Numeric versions get a leading `v`.
+`Coyote3 DNA v3.1.2 | smd-reports v0.8.0`. Numeric versions get a leading `v`.
 The package version identifies the shared template, preset defaults and built-in palettes.
 
 For custom palettes, set a theme name and an optional `revision`. The renderer records
